@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web Informativo</title>
+    <style>
+        /* Estilos Globales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Barra de Navegación */
+        header {
+            background-color: #1e293b;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            color: #ffffff;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        .nav-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: rgb(236, 126, 126);
+            text-align: center;
+            padding: 5rem 2rem;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Contenedor de Secciones */
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-card {
+            background: white;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            scroll-margin-top: 5rem;
+        }
+
+        .section-card h2 {
+            color: #0f172a;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        /* Estilo para las 3 primeras imágenes (Un poco más grandes) */
+        .section-img-large {
+            display: block;
+            max-width: 650px; /* Tamaño mayor para que se aprecien las capturas */
+            width: 100%;
+            height: auto;
+            margin-top: 1.5rem;
+            border-radius: 6px;
+        }
+
+        /* Estilo para el resto de imágenes (Más compactas) */
+        .section-img {
+            display: block;
+            max-width: 450px; 
+            width: 100%;       
+            height: auto;
+            margin-top: 1.5rem;
+            border-radius: 6px;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsivo para móviles */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Portal FP</div>
+            <ul class="nav-links">
+                <li><a href="#aweb">AWEB</a></li>
+                <li><a href="#redes">REDES</a></li>
+                <li><a href="#som">SOM</a></li>
+                <li><a href="#montaje">Montaje y Mantenimiento</a></li>
+                <li><a href="#ipe">IPE</a></li>
+                <li><a href="#digitalizacion">Digitalización</a></li>
+                <li><a href="#Proyecto Intermodular">Proyecto Intermodular</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Plataforma de Contenidos</h1>
+        <p>Trabajo 3º Evaluacion PI Javier Garcia Zapardiel.</p>
+    </section>
+
+    <main class="container">
+
+        <article id="aweb" class="section-card">
+            <h2>AWEB</h2>
+            <p>En Aplicaciones Web este año hemos estado aprendiendo a programar con HTML como esta página que está hecha con HTML y también aprendimos un poco de CSS y de JavaScript. También hemos aprendido a usar Moodle y WordPress.</p>
+            <img src="accest/img/AWEB Captura de pantalla 2026-05-21 104303.png" alt="imagen Aweb Visual" class="section-img-large">
+        </article>
+
+        <article id="redes" class="section-card">
+            <h2>REDES</h2>
+            <p>En la Asignatura de REDES hemos estado practicando el cableado hemos estado en el aula haciedno cables de tipo RJ45, de fibra optica,de coaxial. Luego en el Segun y Tercer trimestre hemos estado utilizando una aplicaciones que se llama Cisco Paket Tracer que es para simular redes relaes con Pcs, Swicthes y router. Tenemos que conectarlos con cables y meternos en sus terminales y con comandos ponerlos para que funcionen y si al terminar mandas un paquete de un lado a otro de la red y funciona esta bien la red entera. Tambien otra forma y la mas segura es comprobar que abajo a la derecha como vemos en la foto nos sale Succerssfull</p>
+            <img src="accest/img/REDES Captura de pantalla 2026-05-21 113547.png" alt="imagen Redes Cisco" class="section-img-large">
+        </article>
+
+        <article id="som" class="section-card">
+            <h2>SOM</h2>
+            <p>En SOM hemos estado dando el Windows, el Linux, los comandos de linus y de windows luego tambien en windows ha hacer ususarios a ponerlos propiedades de usuario, administrador... Luego las carpetas ponerlas permisos de lectura y escritura, Hemos creado marquinas virtuales de Linux, Windows y debian y dentro haciamos trabajos. Por ejemplo en los ordenadores de clase son Linux y cuando teniamos que usar la maquina de windows y luego las personas que tenemos ordenador personal con windows cuando teniamos que usar Linux igual. </p>
+            <img src="accest/img/SOM Captura de pantalla 2026-05-21 120236.png" alt="imagen SOM" class="section-img-large">
+        </article>
+
+        <article id="montaje" class="section-card">
+            <h2>Montaje y mantenimiento</h2>
+            <p>En Montaje y mantenimiento en el primer trimestre hicimos el examen de los binarios, decimal, hexadecimal y binarios. Luego en el segundo trimestre estuvimos en el aula taller con los ordenadores montandolos y desmontadolos, y luego un examen que en 20 minutos teniamos que desmontar el ordenador y montarle y que arrancara. Y en el tercer trimestre hemos hecho un examen de Script y ahora un trabajo para las practicas. </p>
+            <img src="accest/img/Montaje Y MANTENIMENTOCaptura de pantalla 2026-05-21 125753.png" alt="Imagen Montaje" class="section-img">
+        </article>
+
+        <article id="ipe" class="section-card">
+            <h2>IPE</h2>
+            <p>En Ipe nos ha enseñado los riegos laborables en el primer trimestre en una tabla , luego tambien a saber leer nuestra nomina porque hay mucha gente que pierde dinero por la nomina por no saber leerla y tambien ha hacer un contrato.</p>
+            <img src="accest/img/IPE Captura de pantalla 2026-05-21 131559.png" alt="IPE captura" class="section-img">
+        </article>
+
+        <article id="digitalizacion" class="section-card">
+            <h2>Digitalización</h2>
+            <p>Hemos hecho una introduccion a las tecnologias habilitadoras tambein hemos hecho el uso de la Inteligencia Artifical y tambien hemos hecho cosas de comoutacion en la nube.</p>
+            <img src="accest/img/DIGITALIZACION Captura de pantalla 2026-05-21 132052.png" alt="Captura Digitalizacion" class="section-img">
+        </article>
+
+        <article id="Proyecto Intermodular" class="section-card">
+            <h2>Proyecto Intermodular</h2>
+            <p>En Proyecto intermodular hemos hecho la integración de conocimientos técnicos mediante la simulación de un proyecto real.</p>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; Proyecto Final IPE 3º Evaluacion Javier Garcia Zapardiel</p>
+    </footer>
+
+</body>
+</html>
